@@ -250,29 +250,6 @@ if (heroMedia && !prefersReducedMotion) {
 
 
 // ======================================================
-// NEWSLETTER - PROVISIONAL
-// Més endavant el connectarem al sistema real.
-// ======================================================
-
-const newsletterForm =
-  document.querySelector(".newsletter-form");
-
-if (newsletterForm) {
-  newsletterForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    const button =
-      newsletterForm.querySelector("button");
-
-    if (button) {
-      button.textContent = "Ja hi ets ✓";
-    }
-
-    newsletterForm.reset();
-  });
-}
-
-// ======================================================
 // ANY AUTOMÀTIC DEL FOOTER
 // ======================================================
 

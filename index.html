@@ -29,6 +29,7 @@
         }());
     </script>
     <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/proposta.css" />
 </head>
 
 <body id="top">
@@ -45,13 +46,13 @@
             <a href="#shop">Col·lecció</a>
             <a href="#story">Manifest de marca</a>
             <a href="#sitges">Sitges</a>
-            <a href="#contacte">Contacte</a>
+            <a hidden href="#contacte">Contacte</a>
         </nav>
 
         <div class="header-actions">
-            <button class="language-btn" type="button">CA</button>
+            <button hidden class="language-btn" type="button">CA</button>
 
-            <a href="#" class="bag-link">
+            <a hidden href="#" class="bag-link">
                 Cistella
                 <span class="bag-count">0</span>
             </a>
@@ -174,75 +175,92 @@
                     <span class="manifest-line manifest-line-3">valgui la pena celebrar.</span>
                 </h2>
 
-                <div class="manifest-bottom">
+                <div class="manifest-lead">
+                    <div class="manifest-photo" role="img" aria-label="Roques i mar a Sitges, a la posta de sol"></div>
 
-                    <p>
-                        El nom de Sitges prové d’un mot antic: <em>sitja</em>, el dipòsit subterrani on s’hi
-                        guardava el gra, allò més valuós per a la comunitat.
-                    </p>
-
-                    <p>
-                        Aquest origen ens revela una essència profunda: Sitges és, des de sempre, un lloc que
-                        <strong>guarda i custodia tresors</strong>. No només els materials, sinó sobretot els
-                        immaterials: la memòria, la identitat, les tradicions i la llibertat.
-                    </p>
-
-                    <p>
-                        A Sitges, el temps té un ritme vital.
-                    </p>
-
-                    <p>
-                        És un poble que et xiuxiueja a cau d’orella que venim d’una història i que som aquí per
-                        <strong>gaudir del present</strong>, plegats, en comunitat.
-                    </p>
-
-                    <p>
-                        Aquí, cada festa i cada ritual és una sitja de memòria viva: la Festa Major, el Corpus, les
-                        colles de diables, els balls, les poesies, el cinema i els carnavals.
-                    </p>
-
-                    <p>
-                        Tradicions catalanes i mediterrànies que es mantenen gràcies a la passió de grans i joves, i
-                        que connecten la gent amb el que són i amb el que volen ser.
-                    </p>
-
-                    <p>
-                        Però Sitges no és només preservació: és també <strong>obertura al món</strong>.
-                    </p>
-
-                    <p>
-                        És un dels pobles més moderns, inclusius i lliures de la Mediterrània i del món.
-                    </p>
-
-                    <p>
-                        Referent internacional de la comunitat LGTBI+ i de totes les persones que cerquen un lloc on
-                        viure amb plenitud i on celebrar-se sense censura.
-                    </p>
-
-                    <p>
-                        Sitges és, doncs, un poble de <strong>guardians i guardianes</strong>. De què?
-                    </p>
-
-                    <p>
-                        De la naturalesa.<br>
-                        De la identitat i de la memòria col·lectiva.<br>
-                        De la llibertat personal i comunitària.
-                    </p>
-
-                    <p>
-                        Del goig de viure i de compartir la vida.
-                    </p>
-
-                    <p>
-                        I és per això que, més enllà de les seves cases blanques, les platges i els festivals, Sitges
-                        es pot definir d’una manera clara i universal:
-                    </p>
-
-                    <p class="manifest-signature">
-                        <strong>SITGES, GUARDIANS OF JOY</strong>
-                    </p>
-
+                    <div class="manifest-quotes">
+                        <p>Sitges és, des de sempre, un lloc que guarda i custodia tresors.</p>
+                        <p>Però Sitges no és només preservació: és també obertura al món.</p>
+                        <p>Un poble de guardians i guardianes.</p>
+                    </div>
                 </div>
+
+                <details class="manifest-full">
+                    <summary>
+                        <span class="when-closed">Llegeix el manifest</span>
+                        <span class="when-open">Tanca el manifest</span>
+                        <i aria-hidden="true"></i>
+                    </summary>
+
+                    <div class="manifest-bottom">
+    
+                        <p>
+                            El nom de Sitges prové d’un mot antic: <em>sitja</em>, el dipòsit subterrani on s’hi
+                            guardava el gra, allò més valuós per a la comunitat.
+                        </p>
+    
+                        <p>
+                            Aquest origen ens revela una essència profunda: Sitges és, des de sempre, un lloc que
+                            <strong>guarda i custodia tresors</strong>. No només els materials, sinó sobretot els
+                            immaterials: la memòria, la identitat, les tradicions i la llibertat.
+                        </p>
+    
+                        <p>
+                            A Sitges, el temps té un ritme vital.
+                        </p>
+    
+                        <p>
+                            És un poble que et xiuxiueja a cau d’orella que venim d’una història i que som aquí per
+                            <strong>gaudir del present</strong>, plegats, en comunitat.
+                        </p>
+    
+                        <p>
+                            Aquí, cada festa i cada ritual és una sitja de memòria viva: la Festa Major, el Corpus, les
+                            colles de diables, els balls, les poesies, el cinema i els carnavals.
+                        </p>
+    
+                        <p>
+                            Tradicions catalanes i mediterrànies que es mantenen gràcies a la passió de grans i joves, i
+                            que connecten la gent amb el que són i amb el que volen ser.
+                        </p>
+    
+                        <p>
+                            Però Sitges no és només preservació: és també <strong>obertura al món</strong>.
+                        </p>
+    
+                        <p>
+                            És un dels pobles més moderns, inclusius i lliures de la Mediterrània i del món.
+                        </p>
+    
+                        <p>
+                            Referent internacional de la comunitat LGTBI+ i de totes les persones que cerquen un lloc on
+                            viure amb plenitud i on celebrar-se sense censura.
+                        </p>
+    
+                        <p>
+                            Sitges és, doncs, un poble de <strong>guardians i guardianes</strong>. De què?
+                        </p>
+    
+                        <p>
+                            De la naturalesa.<br>
+                            De la identitat i de la memòria col·lectiva.<br>
+                            De la llibertat personal i comunitària.
+                        </p>
+    
+                        <p>
+                            Del goig de viure i de compartir la vida.
+                        </p>
+    
+                        <p>
+                            I és per això que, més enllà de les seves cases blanques, les platges i els festivals, Sitges
+                            es pot definir d’una manera clara i universal:
+                        </p>
+    
+                        <p class="manifest-signature">
+                            <strong>SITGES, GUARDIANS OF JOY</strong>
+                        </p>
+                    </div>
+                </details>
             </div>
 
         </section>
@@ -260,7 +278,7 @@
                         <h2>Primera col·lecció.</h2>
                     </div>
 
-                    <a href="#" class="text-link">
+                    <a hidden href="#" class="text-link">
                         Veure-ho tot →
                     </a>
                 </div>
@@ -272,13 +290,13 @@
                 <!-- Preus provisionals: revisar quan existeixi el catàleg definitiu. -->
                 <article class="product-card product-card-large reveal">
 
-                    <a href="#" class="product-image product-image-1">
+                    <div class="product-image product-image-1">
                         <span class="product-tag">Nou</span>
 
-                        <div class="product-hover">
+                        <div hidden class="product-hover">
                             Veure producte
                         </div>
-                    </a>
+                    </div>
 
                     <div class="product-info">
                         <div>
@@ -294,11 +312,11 @@
 
                 <article class="product-card reveal">
 
-                    <a href="#" class="product-image product-image-2">
-                        <div class="product-hover">
+                    <div class="product-image product-image-2">
+                        <div hidden class="product-hover">
                             Veure producte
                         </div>
-                    </a>
+                    </div>
 
                     <div class="product-info">
                         <div>
@@ -314,11 +332,11 @@
 
                 <article class="product-card reveal">
 
-                    <a href="#" class="product-image product-image-3">
-                        <div class="product-hover">
+                    <div class="product-image product-image-3">
+                        <div hidden class="product-hover">
                             Veure producte
                         </div>
-                    </a>
+                    </div>
 
                     <div class="product-info">
                         <div>
@@ -405,7 +423,7 @@
                         memòria, festa i llibertat.
                     </p>
 
-                    <a href="#" class="text-link">
+                    <a hidden href="#" class="text-link">
                         Descobreix l'origen →
                     </a>
 
@@ -419,35 +437,41 @@
         <!-- ======================================================
          SYMBOL / CAVE
     ======================================================= -->
-        <section class="cave-section">
+        <section class="cave-section" id="caveSection">
+            <div class="cave-stage">
 
-            <div class="cave-copy reveal">
+                <svg class="cave-svg" aria-hidden="true" focusable="false">
+                    <defs>
+                        <clipPath id="caveHole"><path id="caveHolePath" d="M 378.539 381.042 C 352.405 385.158, 338.097 396.428, 331.095 418.413 C 321.835 447.492, 322.098 468.350, 331.953 486.500 C 334.044 490.350, 337.161 496.890, 338.881 501.034 C 352.308 533.393, 384.457 559.884, 405.874 556.235 C 414.188 554.818, 444.797 539.985, 451.034 534.350 C 459.019 527.137, 472.139 496.496, 477.354 472.883 C 487.427 427.271, 481.973 412.945, 447.702 394.996 C 427.808 384.577, 415.591 381.083, 397 380.497 C 390.125 380.281, 381.818 380.526, 378.539 381.042" /></clipPath>
+                    </defs>
+                    <g clip-path="url(#caveHole)">
+                        <image id="cavePhoto" href="assets/images/sitges/sitges-post.jpg" preserveAspectRatio="xMidYMid slice" />
+                        <rect id="caveShade" width="100%" height="100%" />
+                    </g>
+                    <path class="cave-ring" fill-rule="evenodd" d="M 368.500 365.427 C 342.537 370.572, 329.518 383.471, 316.039 417.402 C 306.831 440.581, 305.552 464.806, 312.480 484.823 C 315.701 494.133, 325.370 516.187, 329.615 523.911 C 345.255 552.365, 379.285 574.360, 405.102 572.702 C 444.897 570.146, 477.606 532.132, 489.599 474.500 C 493.423 456.124, 493.690 428.968, 490.145 419 C 483.767 401.068, 472.868 389.902, 451.133 379.036 C 428.312 367.627, 389.585 361.249, 368.500 365.427 M 378.539 381.042 C 352.405 385.158, 338.097 396.428, 331.095 418.413 C 321.835 447.492, 322.098 468.350, 331.953 486.500 C 334.044 490.350, 337.161 496.890, 338.881 501.034 C 352.308 533.393, 384.457 559.884, 405.874 556.235 C 414.188 554.818, 444.797 539.985, 451.034 534.350 C 459.019 527.137, 472.139 496.496, 477.354 472.883 C 487.427 427.271, 481.973 412.945, 447.702 394.996 C 427.808 384.577, 415.591 381.083, 397 380.497 C 390.125 380.281, 381.818 380.526, 378.539 381.042" />
+                    <path class="cave-ring" fill-rule="evenodd" d="M 382.500 309.040 C 345.913 312.108, 320.678 326.308, 304.027 353.196 C 268.823 410.044, 261.616 464.626, 282.950 512.831 C 306.416 565.854, 311.799 575.247, 329.272 593.656 C 355.549 621.340, 399.512 644.023, 426.838 643.994 C 442.172 643.978, 465.750 637.918, 480.382 630.231 C 535.690 601.176, 575.265 524.560, 577.695 441.835 C 578.496 414.558, 576.049 399.974, 567.990 384 C 548.089 344.550, 485.038 314.257, 412 309.053 C 396.234 307.930, 395.741 307.929, 382.500 309.040 M 393 331.135 C 352.387 335.286, 324.516 351.073, 311.657 377.213 C 306.430 387.838, 301.163 404.574, 297.289 422.867 C 293.534 440.601, 293.292 468.083, 296.779 480.837 C 299.531 490.900, 303.737 500.412, 309.032 508.545 C 311.197 511.870, 314.776 519.034, 316.986 524.466 C 329.634 555.550, 349.568 580.788, 378.828 602.764 C 396.154 615.777, 410.317 621.277, 426.500 621.277 C 441.207 621.277, 443.175 620.540, 496 595.273 C 511.831 587.701, 519.394 579.257, 530.279 557 C 549.220 518.272, 557.422 490.516, 563.078 446.011 C 565.616 426.039, 565.062 416.909, 560.652 405.990 C 551.912 384.351, 538.124 372.019, 502.500 353.980 C 463.890 334.428, 429.986 327.354, 393 331.135" />
+                    <path class="cave-ring" fill-rule="evenodd" d="M 401.500 254.632 C 378.569 256.524, 357.955 261.194, 337.945 269.029 C 294.833 285.910, 279.935 300.319, 255.717 348.564 C 218.347 423.008, 215.505 490.359, 247.083 553.165 C 249.324 557.622, 254.732 569.634, 259.100 579.858 C 272.803 611.929, 286.682 632.806, 313.863 662.233 C 348.808 700.066, 414.079 736.560, 464 746.178 C 484.868 750.198, 524.432 745.768, 551.947 736.330 C 648.784 703.113, 719.197 592.120, 726.092 461.827 C 728.905 408.664, 719.406 375.812, 692.612 346.037 C 653.095 302.122, 562.975 266.014, 469 256.442 C 454.042 254.919, 411.765 253.785, 401.500 254.632 M 383.500 293.120 C 366.686 295.203, 334.384 308.912, 318.450 320.727 C 297.489 336.270, 284.991 358.265, 273.579 399.693 C 261.241 444.486, 260.048 477.757, 269.679 508.426 C 274.223 522.894, 278.500 530.780, 294.746 554.643 C 295.982 556.457, 298.979 562.422, 301.407 567.898 C 316.495 601.930, 342.399 636.030, 373.500 662.806 C 391.608 678.395, 406.652 684.256, 428.500 684.234 C 444.920 684.217, 452.514 681.828, 481.500 667.561 C 494.150 661.334, 510.125 653.511, 517 650.176 C 538.895 639.554, 548.352 629.832, 560.944 605 C 585.977 555.632, 600.327 509.507, 606.990 457 C 608.141 447.925, 609.546 436.900, 610.111 432.500 C 613.522 405.953, 603.244 378.923, 581.595 357.500 C 558.801 334.944, 507.655 308.659, 467 298.607 C 441.997 292.425, 407.444 290.154, 383.500 293.120 M 563.597 309.580 C 598.195 331.263, 616.891 356.761, 625.130 393.500 C 629.388 412.489, 628.587 456.500, 623.419 487.500 C 604.491 601.047, 545.574 685.344, 469.079 708.329 L 457.657 711.761 463.079 712.969 C 485.109 717.878, 509.861 714.228, 537.522 701.990 C 544.930 698.713, 562.356 691.475, 576.246 685.906 C 608.075 673.145, 614.585 669.411, 627.514 656.500 C 636.401 647.624, 638.442 644.869, 645.668 632 C 676.577 576.945, 693.677 527.173, 700.466 472.500 C 701.354 465.350, 702.790 454.550, 703.657 448.500 C 709.132 410.284, 690.818 375.384, 651.487 349.084 C 635.188 338.185, 595.199 318.651, 568.283 308.439 C 553.270 302.743, 552.852 302.845, 563.597 309.580" />
+                    <path class="cave-ring" fill-rule="evenodd" d="M 358.500 182.538 C 306.711 188.213, 267.356 206.779, 238.171 239.303 C 172.830 312.119, 141.341 383.194, 144.346 451.081 C 145.837 484.758, 151.154 505.636, 170.049 552 C 175.989 566.575, 183.180 584.800, 186.028 592.500 C 208.829 654.136, 247.951 705.470, 305.072 748.707 C 344.503 778.553, 395.924 805.751, 429.335 814.432 C 462.024 822.925, 509.848 822.908, 550.306 814.388 C 650.370 793.317, 737.956 713.677, 786.881 599.275 C 808.833 547.947, 821.900 488.066, 820.746 444.087 C 818.729 367.175, 775.618 313.223, 671.405 257.191 C 575.809 205.792, 440.617 173.538, 358.500 182.538 M 375.500 226.656 C 347.287 230.011, 321.358 236.647, 300 245.978 C 259.860 263.516, 233.114 299.793, 209.177 369.167 C 198.545 399.981, 195.487 416.985, 195.542 445 C 195.611 479.840, 202.025 502.495, 220.663 533.730 C 224.383 539.964, 228.194 548.443, 231.537 557.923 C 255.911 627.036, 296.804 682.724, 360.412 733.423 C 414.797 776.770, 464.185 787.773, 527 770.536 C 543.214 766.087, 567.252 760.079, 593.500 753.915 C 619.674 747.768, 624.783 746.122, 638.500 739.416 C 658.248 729.762, 668.711 720.215, 688.823 693.500 C 735.101 632.028, 764.058 573.314, 780.064 508.500 C 782.237 499.700, 785.133 488.675, 786.499 484 C 790.948 468.771, 791.483 464.956, 791.404 449 C 791.306 429.052, 788.906 419.259, 779.520 400.500 C 765.840 373.162, 743.987 350.219, 710 327.514 C 614.935 264.005, 537.696 234.535, 446.696 227.053 C 435.039 226.094, 382.679 225.803, 375.500 226.656" />
+                    <path class="cave-ring" fill-rule="evenodd" d="M 451.708 93.457 C 417.694 97.780, 390.378 107.641, 352.167 129.392 C 345.934 132.940, 333.784 138.850, 325.167 142.525 C 246.420 176.111, 187.570 221.844, 129.231 294.789 C 105.986 323.855, 91.527 349.662, 85.587 372.692 C 79.569 396.023, 82.445 450.440, 95.030 551.327 C 99.906 590.417, 98.940 588.415, 143.881 652.500 C 208.441 744.562, 245.507 793.538, 266.489 814.503 C 303.732 851.718, 349.010 875.236, 400.208 883.957 C 466.940 895.325, 545.644 891.424, 611.596 873.480 C 713.677 845.707, 779.747 801.290, 815.941 736.106 C 833.303 704.838, 871.745 602.993, 887.428 546.715 C 908.871 469.767, 905.412 405.708, 876.618 346.500 C 842.599 276.549, 788.354 209.962, 733.986 171.417 C 696.475 144.823, 651.447 124.420, 607.500 114.103 C 600.350 112.424, 583.925 108.535, 571 105.461 C 540.571 98.222, 536.069 97.277, 520.500 94.859 C 503.482 92.216, 467.276 91.478, 451.708 93.457 M 446 127.016 C 407.970 132.320, 332.514 164.868, 285.500 196.246 C 237.643 228.188, 189.807 276.400, 156.921 325.836 C 135.929 357.394, 128.908 378.454, 126.865 416 C 123.457 478.613, 132.464 535.570, 152.406 577.525 C 169.978 614.492, 225.871 694.745, 285.322 768.369 C 314.716 804.771, 348.494 827.349, 388.944 837.632 C 427.866 847.528, 500.805 851.110, 549.500 845.518 C 628.715 836.421, 704.693 808.490, 747.785 772.625 C 780.243 745.611, 792.471 722.314, 839.574 597.756 C 861.102 540.826, 863.459 530.618, 864.676 489 C 866.648 421.624, 846.958 354.934, 810.459 305.368 C 741.939 212.315, 645.474 153.146, 529.500 133.035 C 497.760 127.532, 461.199 124.896, 446 127.016" />
+                    <path class="cave-ring" fill-rule="evenodd" d="M 510.500 6.609 C 416.692 10.724, 336.313 33.549, 258.108 78.281 C 236.270 90.772, 162.787 138.787, 145.667 151.752 C 36.761 234.228, -8.329 352.857, 11.020 506 C 26.800 630.897, 81.370 739.524, 175.540 833.496 C 253.939 911.728, 338.561 956.968, 449 979.689 C 474.478 984.931, 475.556 984.976, 527 982.969 C 573.343 981.161, 593.462 978.490, 632.632 968.945 C 733.636 944.330, 805.388 900.727, 854.716 833.986 C 879.459 800.509, 932.943 709.588, 965.002 646.500 C 989.381 598.528, 997.590 555.561, 991.561 507.500 C 982.145 432.445, 963.298 315.199, 957.981 298.599 C 954.298 287.102, 938.974 256.075, 928.207 238.315 C 896.919 186.709, 856.242 145.627, 799.875 108.705 C 679.416 29.802, 602.269 2.583, 510.500 6.609 M 474.042 52.089 C 447.955 55.464, 436.480 59.632, 374.500 88.249 C 263.577 139.465, 204.336 168.702, 183 182.758 C 102.273 235.941, 62.981 315.721, 63.004 426.395 C 63.033 563.654, 117.553 686.771, 224.306 790.652 C 301.004 865.286, 382.129 910.524, 469 927.103 C 481.172 929.426, 495.960 929.200, 546.500 925.921 C 671.570 917.808, 755.814 879.067, 818.150 801 C 869.782 736.337, 924.457 640.110, 936.950 591.914 C 945.735 558.017, 945.371 538.251, 934.702 470 C 925.890 413.628, 924.106 401.244, 919.999 367.913 C 915.333 330.045, 909.884 310.642, 896.013 282.500 C 859.825 209.083, 768.792 130.332, 673.500 90.005 C 607.377 62.022, 522.291 45.848, 474.042 52.089" />
+                </svg>
 
-                <p class="section-label">
-                    El símbol
-                </p>
+                <p class="section-label cave-label">El símbol</p>
 
-                <h2>
-                    REFUGI.<br>
-                    PORTAL.<br>
-                    GUARDIANA.
+                <h2 class="cave-words">
+                    <span>REFUGI.</span>
+                    <span>PORTAL.</span>
+                    <span>GUARDIANA.</span>
                 </h2>
 
+                <p class="cave-description">
+                    Una forma inspirada en la Cova del Gegant.
+                    Una entrada, un refugi i una memòria
+                    convertida en símbol contemporani.
+                </p>
             </div>
-
-
-            <div class="cave-symbol" aria-hidden="true">
-                <img src="assets/logos/isologo-cueva.png" alt="" />
-            </div>
-
-
-            <p class="cave-description reveal">
-                Una forma inspirada en la Cova del Gegant.
-                Una entrada, un refugi i una memòria
-                convertida en símbol contemporani.
-            </p>
-
         </section>
+
 
 
         <!-- ======================================================
@@ -470,21 +494,10 @@
             </div>
 
 
-            <form class="newsletter-form reveal">
-
-                <label for="email">
-                    El teu correu electrònic
-                </label>
-
-                <div class="newsletter-input">
-                    <input id="email" type="email" placeholder="tu@email.com" required />
-
-                    <button type="submit">
-                        Uneix-m'hi →
-                    </button>
-                </div>
-
-            </form>
+            <div class="newsletter-soon reveal">
+                <strong>Molt aviat</strong>
+                <p>D'aquí a poc t'hi podràs apuntar des d'aquí mateix.</p>
+            </div>
 
         </section>
 
@@ -509,13 +522,13 @@
                 <a href="#sitges">Sitges</a>
             </div>
 
-            <div>
+            <div hidden>
                 <a href="#">Instagram</a>
                 <a href="#">TikTok</a>
-                <a href="#contacte">Contacte</a>
+                <a hidden href="#contacte">Contacte</a>
             </div>
 
-            <div>
+            <div hidden>
                 <a href="#">Enviaments</a>
                 <a href="#">Canvis</a>
                 <a href="#">Privacitat</a>
@@ -537,6 +550,7 @@
     </a>
 
     <script src="js/main.js"></script>
+    <script src="js/proposta.js"></script>
 
 </body>
 

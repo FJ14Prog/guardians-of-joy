@@ -1,0 +1,166 @@
+/* PROPOSTA: només el manifest i la cova. Es carrega després de styles.css. */
+
+/* ---------- Manifest ---------- */
+.manifest-lead {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+    gap: clamp(36px, 6vw, 110px);
+    align-items: stretch;
+}
+.manifest-photo {
+    min-height: clamp(420px, 46vw, 720px);
+    background: url("../assets/images/sitges/sitges-roca.jpg") 40% bottom / cover;
+}
+.manifest-quotes {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 44px;
+}
+.manifest-quotes p {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(28px, 3.1vw, 50px);
+    line-height: 1.08;
+    text-wrap: balance;
+}
+.manifest-quotes p:nth-child(2) { color: var(--terracotta); }
+
+.manifest-full { margin-top: clamp(40px, 5vw, 72px); border-top: 1px solid rgba(17, 17, 17, 0.25); }
+.manifest-full summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+    font-size: 16px;
+    cursor: pointer;
+    list-style: none;
+}
+.manifest-full summary::-webkit-details-marker { display: none; }
+.manifest-full summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.manifest-full summary i { position: relative; width: 18px; height: 18px; }
+.manifest-full summary i::before,
+.manifest-full summary i::after {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 0;
+    width: 18px;
+    height: 1.5px;
+    background: currentColor;
+    transition: transform 0.35s var(--ease);
+}
+.manifest-full summary i::after { transform: rotate(90deg); }
+.manifest-full[open] summary i::after { transform: rotate(0); }
+.manifest-full[open] .when-closed,
+.manifest-full:not([open]) .when-open { display: none; }
+
+.manifest-full .manifest-bottom {
+    max-width: none;
+    margin: 0;
+    padding: 20px 0 10px;
+    columns: 2;
+    column-gap: clamp(36px, 6vw, 110px);
+}
+.manifest-full .manifest-bottom p { break-inside: avoid; opacity: 1; transform: none; animation: none; }
+.manifest-full .manifest-bottom .manifest-signature { column-span: all; max-width: none; }
+
+/* ---------- Cova ---------- */
+.cave-section {
+    display: block;
+    height: 340vh;
+    min-height: 0;
+    padding: 0;
+    overflow: visible;
+}
+.cave-stage {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100svh;
+    overflow: hidden;
+    background: var(--white);
+}
+.cave-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+#caveShade { fill: #111; opacity: 0; }
+.cave-label { position: absolute; z-index: 3; top: 110px; left: clamp(25px, 5vw, 90px); }
+.cave-words { margin: 0; font-family: var(--font-display); font-weight: 400; line-height: 0.9; }
+.cave-words span {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: clamp(54px, 11vw, 190px);
+    white-space: nowrap;
+    color: white;
+    opacity: 0;
+}
+.cave-words span:first-child {
+    left: clamp(25px, 5vw, 90px);
+    transform: translateY(-50%);
+    color: var(--ink);
+    opacity: 1;
+}
+.cave-section .cave-description {
+    position: absolute;
+    left: 50%;
+    bottom: 11vh;
+    width: min(340px, 84vw);
+    max-width: none;
+    margin: 0;
+    transform: translateX(-50%);
+    text-align: center;
+    font-size: 15px;
+    color: white;
+    opacity: 0;
+}
+
+/* Sense moviment: les tres paraules juntes i el símbol quiet */
+.cave-section.is-static { height: auto; }
+.is-static .cave-words { position: absolute; z-index: 3; top: 50%; left: clamp(25px, 5vw, 90px); transform: translateY(-50%); }
+.is-static .cave-words span { position: static; display: block; transform: none; color: var(--ink); opacity: 1; font-size: clamp(46px, 7.4vw, 120px); }
+.is-static .cave-description { left: clamp(25px, 5vw, 90px); bottom: 7vh; transform: none; text-align: left; color: var(--ink); opacity: 1; }
+
+@media (max-width: 1000px) {
+    .cave-words span:first-child { top: 25%; }
+    .is-static .cave-words { top: 27%; }
+}
+@media (max-width: 700px) {
+    .manifest-lead { grid-template-columns: 1fr; }
+    .manifest-photo { min-height: 112vw; }
+    .manifest-quotes { gap: 30px; }
+    .manifest-full .manifest-bottom { columns: 1; }
+    .cave-label { top: 92px; left: 20px; }
+    .cave-words span:first-child, .is-static .cave-words { left: 20px; }
+}
+
+/* ---------- Correccions ---------- */
+[hidden] { display: none !important; }
+.footer-brand { width: 100%; margin-left: 0; }
+.newsletter-soon strong { display: block; font-family: var(--font-display); font-weight: 500; font-size: clamp(30px, 3.4vw, 54px); line-height: 1; }
+.newsletter-soon p { margin: 16px 0 0; padding-top: 16px; border-top: 1px solid var(--ink); font-size: 16px; }
+.footer-links { grid-template-columns: 1fr; }
+.footer-links div { flex-direction: row; flex-wrap: wrap; gap: 14px 34px; }
+.footer-links a { font-size: 15px; }
+@media (max-width: 700px) {
+    .hero h1 { font-size: clamp(40px, 15vw, 68px); }
+}
+
+/* ---------- Colors del territori ----------
+   calç: manifest i cova / terra: col·lecció / nit: sigues qui ets i peu
+   mar: Sitges / vinyes: butlletí */
+.shop-section, .sitges {
+    color: var(--white);
+    box-shadow: 0 0 0 100vmax var(--field);
+    clip-path: inset(0 -100vmax);
+    background: var(--field);
+    border: 0;
+}
+.shop-section { --field: #8a5745; }
+.sitges { --field: var(--navy); }
+.shop-section .product-info { font-size: 15px; }
+.shop-section .product-info h3 { font-size: 17px; }
+.shop-section .product-info p { opacity: 0.85; }
+.shop-section .product-tag { color: var(--ink); }
+.sitges-story { background: var(--sea); color: var(--ink); }

@@ -317,7 +317,7 @@ button {
     height: 100%;
 
     background:
-        url("../assets/images/hero/hero-home.jpg"),
+        url("../assets/images/hero/hero-home.webp"),
         linear-gradient(120deg,
             #172532 0%,
             #3d5965 42%,
@@ -944,7 +944,7 @@ html.hero-intro .hero-seal {
         linear-gradient(180deg,
             rgba(0, 0, 0, 0.02),
             rgba(0, 0, 0, 0.16)),
-        url("../assets/images/campaign/colleccio-sweatshirt-terracota.jpg"),
+        url("../assets/images/campaign/colleccio-sweatshirt-terracota.webp"),
         linear-gradient(135deg,
             #e6e4df,
             #c7c5bf);
@@ -955,7 +955,7 @@ html.hero-intro .hero-seal {
 
 .product-image-2 {
     background:
-        url("../assets/images/campaign/colleccio-tote-lifestyle.jpg"),
+        url("../assets/images/campaign/colleccio-tote-lifestyle.webp"),
         linear-gradient(135deg,
             #a6c1b8,
             #738e82);
@@ -1066,7 +1066,7 @@ html.hero-intro .hero-seal {
         linear-gradient(160deg,
             rgba(0, 0, 0, 0.1),
             rgba(0, 0, 0, 0.4)),
-        url("../assets/images/campaign/sigues-qui-ets-definitiva.png"),
+        url("../assets/images/campaign/sigues-qui-ets-definitiva.webp"),
         linear-gradient(125deg,
             #8c5f4d,
             #c09a78);
