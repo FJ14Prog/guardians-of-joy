@@ -753,7 +753,7 @@ html.hero-intro .hero-seal {
 
 .manifest-content h2 {
     margin:
-        clamp(32px, 5.5vw, 78px) 0 64px;
+        clamp(32px, 5.5vw, 78px) 0 clamp(38px, 4.5vw, 56px);
 
     max-width: 1200px;
 
@@ -824,22 +824,41 @@ html.hero-intro .hero-seal {
 }
 
 .manifest-bottom {
-    display: grid;
+    display: block;
 
-    grid-template-columns: 1fr 1fr;
+    max-width: 920px;
 
-    gap: 80px;
-
-    max-width: 700px;
-
-    margin-left: auto;
+    margin-left: clamp(64px, 8vw, 160px);
 }
 
 .manifest-bottom p {
-    margin: 0;
+    margin: 0 0 18px;
 
-    font-size: 14px;
-    line-height: 1.6;
+    font-size: clamp(15px, 1.08vw, 18px);
+    line-height: 1.72;
+}
+
+.manifest-bottom p:last-child {
+    margin-bottom: 0;
+}
+
+.manifest-bottom strong {
+    font-weight: 700;
+}
+
+.manifest-bottom em {
+    font-style: italic;
+}
+
+.manifest-bottom .manifest-signature {
+    max-width: 760px;
+
+    margin-top: clamp(34px, 5vw, 64px);
+
+    font-family: var(--font-display);
+    font-size: clamp(34px, 5.4vw, 78px);
+    line-height: 0.9;
+    letter-spacing: 0;
 }
 
 
@@ -1727,9 +1746,8 @@ html.hero-intro .hero-seal {
     }
 
     .manifest-bottom {
-        grid-template-columns: 1fr;
-
-        gap: 25px;
+        max-width: none;
+        margin-left: 0;
     }
 
     .shop-heading {
